@@ -1,7 +1,7 @@
 {
   "name": "nimion-editor",
   "version": "0.1.0",
-  "description": "A from-scratch, dependency-free React rich text editor for web apps — custom WYSIWYG built on contentEditable",
+  "description": "A from-scratch, dependency-free React rich text editor for web apps \u2014 custom WYSIWYG built on contentEditable",
   "keywords": [
     "rich-text",
     "wysiwyg",
@@ -43,8 +43,8 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
+    "build": "node init && tsc",
+    "dev": "node init && tsc --watch",
     "clean": "rm -rf dist",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -61,6 +61,7 @@
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "jsdom": "^29.1.1",
+    "node-fetch": "^3.3.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "typescript": "^5.6.0",
